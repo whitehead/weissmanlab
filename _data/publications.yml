@@ -1,3 +1,68 @@
+- title: 'Pycea: a scverse toolkit for single-cell lineage tracing analysis.'
+  authors:
+  - William N Colgan
+  - Eric Weine
+  - Luke W Koblan
+  - Matthew G Jones
+  - Jonathan S Weissman
+  - Nir Yosef
+  publication_date: 06/11/26
+  publication_year: '2026'
+  pubmed_id: '42990596'
+  abstract: Lineage tracing enables reconstruction of cellular histories in development,
+    regeneration, and disease, but integrating lineage data into single-cell analysis
+    workflows remains challenging. We introduce Pycea, a Python toolkit for lineage
+    analysis and visualization, and TreeData, an extension of AnnData that stores
+    lineage trees alongside cellular measurements. TreeData is compatible with Scanpy
+    and other scverse tools, enabling integrated analysis without converting between
+    formats. Pycea provides scalable methods for tree visualization, clade identification,
+    distance comparisons, ancestral state inference, and lineage statistics. This
+    software is open source and available at https://github.com/YosefLab/pycea.
+  doi: 10.64898/2026.10.30.763227
+  journal: biorxiv
+- title: Durable and reversible epigenetic programming of human hematopoietic stem
+    cells as a platform for modulation of platelet function.
+  authors:
+  - Tianyi Ye
+  - Wanying Xu
+  - Maria N Barrachina
+  - Peng Lyu
+  - Mateusz Antoszewski
+  - Lucrezia Della Volpe
+  - Chun-Jie Guo
+  - Andrew J Lee
+  - Emily Villalpando
+  - Isaac A Johnson
+  - Madelaine S Theardy
+  - Spencer D Shelton
+  - Lara Wahlster
+  - Alexis Caulier
+  - Luana Messa
+  - Michael Poeschla
+  - Gaurav Agarwal
+  - Ronodeep Mitra
+  - Alec A Schmaier
+  - Jonathan S Weissman
+  - Kellie R Machlus
+  - Vijay G Sankaran
+  publication_date: 05/11/26
+  publication_year: '2026'
+  pubmed_id: '42987831'
+  abstract: "Programmable epigenome editing offers control of gene expression without\
+    \ altering DNA sequence, but its capacity to program human hematopoietic stem\
+    \ cells (HSCs) and their differentiated progeny remains incompletely characterized.\
+    \ Here, we establish that DNA methylation-based epigenome editors delivered transiently\
+    \ as RNA induce heritable gene silencing in primary human HSCs. Targeting the\
+    \ platelet integrin \u03B23 (ITGB3) produced silencing that persisted through\
+    \ long-term HSC self-renewal and megakaryocytic differentiation, impaired aggregation\
+    \ of in vitro-derived platelets, and was partially reversed through targeted demethylation\
+    \ at this locus. Silencing remained stable in human HSCs 4 months after transplantation\
+    \ into mice. Targeting additional platelet-associated genes demonstrated broad\
+    \ applicability with this approach. Together, these findings establish DNA methylation-based\
+    \ epigenome editing as a platform for durable and reversible programming of human\
+    \ HSCs and demonstrate its application to modulating platelet function."
+  doi: 10.1016/j.stem.2026.10.009
+  journal: Cell stem cell
 - title: Promoter of lncRNA Gene PVT1 Is a Tumor-Suppressor DNA Boundary Element.
   authors:
   - Seung Woo Cho
