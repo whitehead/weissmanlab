@@ -132,7 +132,7 @@
   email: bertozzi@wi.mit.edu
   id: TessaBertozzi
   alum: true
-  now: Senior Scientist | Conception Biosciences
+  now: Principle Scientist | Conception Biosciences
 
 - name: Ania Puszynska
   pos: Post-doc
@@ -183,6 +183,12 @@
   id: SamuelGould
   alum: false
 
+- name: Sachin Kumar
+  pos: Post-doc
+  email: skumar@wi.mit.edu
+  id: SachinKumar
+  alum: false
+
 - name: Alex LeNail
   pos: Grad student
   email: lenail@mit.edu
@@ -190,8 +196,8 @@
   alum: true
   now: Postdoctoral Fellow | Church Lab, Harvard Medical School
 
-- name: Yi Hua Chen
-  pos: PhD Student
+- name: Yi Chen-Neumann
+  pos: Post-doc
   email: yhc@wi.mit.edu
   id: YiChen
   alum: false
@@ -238,7 +244,7 @@
   pos: Masters Student
   email: klainde@wi.mit.edu
   id: Kadri-AnnLainde
-  alum: false
+  alum: true
 
 - name: Timosh Rueff
   pos: Masters Student
