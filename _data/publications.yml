@@ -1,3 +1,13 @@
+- title: Three axes for functional genomics.
+  authors:
+  - Reuben A Saunders
+  - Xiaowei Zhuang
+  - Jonathan S Weissman
+  publication_date: 05/12/26
+  publication_year: '2026'
+  pubmed_id: '43139856'
+  doi: 10.1038/s41592-026-03374-6
+  journal: Nature methods
 - title: SOUR Disentangles Heritable and Microenvironmental Contributions to Intratumoral
     Heterogeneity in Spatial Lineage Tracing Data.
   authors:
