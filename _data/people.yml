@@ -454,7 +454,8 @@
   pos: PhD Student
   email: wcolgan@wi.mit.edu
   id: WilliamColgan
-  alum: false
+  alum: true
+  now: Scientist, Machine Learning | Flagship Pioneering
 
 - name: Abbie Ireland
   pos: Post-doc
